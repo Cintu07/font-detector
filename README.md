@@ -1,4 +1,4 @@
-# 🎨 FontPeek — Instantly Detect Fonts on Any Website (V3.0)
+# FontPeek, Instantly Detect Fonts on Any Website (V3.0)
 
 FontPeek is a lightweight Chrome extension that reveals the font behind any selected text — now powered by a fully upgraded tooltip engine, a redesigned popup, dark mode, history tracking, and smarter internals.
 
@@ -6,14 +6,14 @@ V3 is the biggest glow-up yet. Faster. Cleaner. Actually useful.
 
 ---
 
-## 🚀 What’s New in V3.0
+## What’s New in V3.0
 
-### ⚡ Completely Upgraded Tooltip
+### Completely Upgraded Tooltip
 - Quick-action buttons:
-  - 📝 Copy font  
-  - 💻 Copy full CSS  
-  - 🎨 Copy color  
-  - 🅶 Open Google Fonts  
+  - Copy font  
+  - Copy full CSS  
+  - Copy color  
+  - Open Google Fonts  
 - Google Fonts detection + badge  
 - Richer property breakdown  
 - Polished visuals + smoother animations  
@@ -23,7 +23,7 @@ V3 is the biggest glow-up yet. Faster. Cleaner. Actually useful.
 
 ---
 
-## 🌙 Full Dark Mode Support
+## Full Dark Mode Support
 - Toggle inside popup  
 - Saves preference via sync storage  
 - Tooltip theme updates instantly  
@@ -31,7 +31,7 @@ V3 is the biggest glow-up yet. Faster. Cleaner. Actually useful.
 
 ---
 
-## 🕘 Font History Tracking
+## Font History Tracking
 - Stores recently inspected fonts (deduped)  
 - Listed in the popup  
 - One-click copy  
@@ -40,7 +40,7 @@ V3 is the biggest glow-up yet. Faster. Cleaner. Actually useful.
 
 ---
 
-## 🎛 Popup Redesign (New UI)
+## Popup Redesign (New UI)
 - Gradient, modern visual style  
 - Tabs: **Settings** + **History**  
 - Version badge  
@@ -50,7 +50,7 @@ V3 is the biggest glow-up yet. Faster. Cleaner. Actually useful.
 
 ---
 
-## 🛠 Background Service Worker (New)
+## Background Service Worker (New)
 - Runs install-time initialization  
 - Manages history + theme storage  
 - Cleans old data  
@@ -59,7 +59,7 @@ V3 is the biggest glow-up yet. Faster. Cleaner. Actually useful.
 
 ---
 
-## 🧩 Manifest + Asset Upgrades
+## Manifest + Asset Upgrades
 - Proper MV3 service worker registration  
 - New popup HTML/CSS/JS architecture  
 - Updated permissions  
@@ -68,9 +68,9 @@ V3 is the biggest glow-up yet. Faster. Cleaner. Actually useful.
 
 ---
 
-## 🎮 How to Use
+## How to Use
 
-### ⚡ Tooltip (Select Any Text)
+### Tooltip (Select Any Text)
 - Select any text  
 - Tooltip appears with:  
   - Font name  
@@ -78,19 +78,19 @@ V3 is the biggest glow-up yet. Faster. Cleaner. Actually useful.
   - CSS details  
   - Quick-action buttons  
 
-### 🎛 Popup (Click Extension Icon)
+### Popup (Click Extension Icon)
 - Toggle dark mode  
 - View font history  
 - One-click copy  
 - Clear history  
 
-### ⌨️ Shortcuts
+### Shortcuts
 - `Ctrl + Shift + F` — Force refresh tooltip  
 - `ESC` — Close tooltip  
 
 ---
 
-## 📥 Manual Installation
+## Manual Installation
 (Chrome Web Store version coming later)
 
 1. Download this repository  
@@ -99,18 +99,18 @@ V3 is the biggest glow-up yet. Faster. Cleaner. Actually useful.
 4. Click **Load Unpacked**  
 5. Select the project folder  
 
-Done. 🎉
+Done.
 
 ---
 
-## 🤝 Contribute
+## Contribute
 
 PRs are welcome.  
 If you wanna improve performance, UI, or detection — jump in.
 
 ---
 
-## 🐛 Issues
+## Issues
 Found a bug? Open an issue with:
 - Chrome version  
 - OS  
@@ -120,7 +120,7 @@ Found a bug? Open an issue with:
 
 ---
 
-## 📜 Project History (Short & Clean)
+## Project History (Short & Clean)
 
 ### **V1 (2025-10-24)**
 - Basic font detector  
@@ -145,10 +145,10 @@ Massive rebuild with:
 
 ---
 
-## ⭐ Show Support
+## Show Support
 If FontPeek helped you, star the repo!  
-It keeps the project alive 💜
+It keeps the project alive 
 
 ---
 
-Made with ❤️ by **Pawan Kalyan (Cintu)**  
+Made with by **Pawan Kalyan (Cintu)**  
